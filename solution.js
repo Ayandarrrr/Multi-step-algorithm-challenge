@@ -106,3 +106,32 @@ const students = [
   { name: "Shadrack", score: 95 },
   { name: "Qhawekazi", score: 88 }
 ];
+
+const result = analyzeStudents(students);
+
+console.log(result);
+
+console.assert(
+  result.top3.length === 3,
+  "Top 3 should contain 3 students"
+);
+
+console.assert(
+  result.top3[0].score === 95,
+  "Highest score should be first"
+);
+
+console.assert(
+  result.average === 87.6,
+  "Average should be 87.6"
+);
+
+console.assert(
+  result.belowAverage.length === 2,
+  "Should have 2 students below average"
+);
+
+console.assert(
+  result.belowAverage[0].name === "Tina",
+  "Tina should be below average"
+);
