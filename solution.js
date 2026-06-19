@@ -36,3 +36,19 @@ function bubbleSortDescending(students) {
 
   return sorted;
 }
+
+/**
+ * Calculates the average score of all students.
+ *
+ * @param {Object[]} students - Array of student objects.
+ * @returns {number} Average score.
+ */
+function calculateAverage(students) {
+  let total = 0;
+
+  for (let i = 0; i < students.length; i++) {
+    total += students[i].score;
+  }
+
+  return total / students.length;
+}
