@@ -52,3 +52,22 @@ function calculateAverage(students) {
 
   return total / students.length;
 }
+
+/**
+ * Returns students who scored below average.
+ *
+ * @param {Object[]} students - Array of student objects.
+ * @param {number} average - Class average.
+ * @returns {Object[]} Students below average.
+ */
+function getBelowAverageStudents(students, average) {
+  const belowAverage = [];
+
+  for (let i = 0; i < students.length; i++) {
+    if (students[i].score < average) {
+      belowAverage.push(students[i]);
+    }
+  }
+
+  return belowAverage;
+}
