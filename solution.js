@@ -98,3 +98,11 @@ function analyzeStudents(students) {
     belowAverage
   };
 }
+
+const students = [
+  { name: "Tina", score: 85 },
+  { name: "Tony", score: 92 },
+  { name: "Naledi", score: 78 },
+  { name: "Shadrack", score: 95 },
+  { name: "Qhawekazi", score: 88 }
+];
