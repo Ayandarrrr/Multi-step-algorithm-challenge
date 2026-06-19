@@ -71,3 +71,30 @@ function getBelowAverageStudents(students, average) {
 
   return belowAverage;
 }
+/**
+ * Analyzes student scores and returns:
+ * - Top 3 scorers
+ * - Class average
+ * - Students below average
+ *
+ * @param {Object[]} students - Array of student objects.
+ * @returns {Object} Analysis results.
+ */
+function analyzeStudents(students) {
+  const sortedStudents = bubbleSortDescending(students);
+
+  const top3 = sortedStudents.slice(0, 3);
+
+  const average = calculateAverage(students);
+
+  const belowAverage = getBelowAverageStudents(
+    students,
+    average
+  );
+
+  return {
+    top3,
+    average,
+    belowAverage
+  };
+}
